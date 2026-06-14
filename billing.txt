@@ -1,0 +1,1 @@
+main: invoice total = 5000
