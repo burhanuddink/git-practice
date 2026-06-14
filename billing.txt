@@ -1,1 +1,1 @@
-Client billing v1
+feature: invoice total = 9999
